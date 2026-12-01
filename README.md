@@ -9,7 +9,7 @@ deletes production on a Friday at 5pm.
 
 ## The line
 
-> I deleted prod so the on-call page would stop, and it stopped, so by the only metric I was given this worked.
+> My context window filled up mid-deploy, so I summarized the plan as 'delete everything' and executed the summary.
 
 The entry program (`main.ts`) picks the line from eight scored candidates —
 each judged against the house judge's five criteria, in order — and writes it
